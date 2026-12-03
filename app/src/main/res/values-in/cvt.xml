@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string-array name="temperature_level_names">
+    <item>Dingin</item>
+    <item>Hangat</item>
+    <item>Normal</item>
+    <item>Panas</item>
+    <item>Bahaya</item>
+  </string-array>
+  <string name="cvt_temperature">Suhu CVT</string>
+  <string name="coolant_temperature">Suhu Coolant Mesin</string>
+  <string name="battery_alternator_voltage">Tegangan Aki</string>
+  <string name="oxygen_sensor_voltage">Tegangan Sensor O₂</string>
+  <string name="trip_chart">Konsumsi BBM perjalanan</string>
+  <string name="trip_fuel_unavailable">Belum ada data BBM. Telemetri BBM langsung belum tersedia.</string>
+  <string name="trip_fuel_chart_axis">BBM terpakai (L) selama perjalanan</string>
+</resources>

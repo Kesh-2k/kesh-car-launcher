@@ -1,5 +1,40 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+  <string name="map_my_location">My location</string>
+  <string name="open_navigation">Open navigation</string>
+  <string name="open_google_maps">Open Google Maps</string>
+  <string name="traffic_pick_destination">Tap the map to set your destination</string>
+  <string name="google_navigation_key">Add a Google Maps API key to enable navigation.</string>
+  <string name="google_navigation_location">Enable precise location for Google navigation.</string>
+  <string name="google_navigation_connecting">Opening Google Maps…</string>
+  <string name="google_navigation_auth">Google navigation could not authorize this APK. Check the API key and its restrictions.</string>
+  <string name="google_navigation_quota">Google could not verify routing quota. Check billing and quota in Google Cloud.</string>
+  <string name="google_navigation_network">Google routing did not respond. Tap Retry to try the same destination.</string>
+  <string name="google_navigation_terms">Accept Google’s navigation terms to continue.</string>
+  <string name="google_navigation_unavailable">Google navigation is unavailable. Check internet access and Google Play services.</string>
+  <string name="google_navigation_start">Start</string>
+  <string name="google_navigation_retry">Retry</string>
+  <string name="google_navigation_preview">%1$s · %2$d min · %3$.1f km</string>
+  <string name="google_navigation_legal">Legal notices</string>
+  <string name="google_navigation_policies">Google Maps Terms of Service: https://www.google.com/help/terms_maps/\nGoogle Privacy Policy: https://policies.google.com/privacy</string>
+  <string name="destination_query">Search places or addresses</string>
+  <string name="destination_search">Search</string>
+  <string name="destination_recent">Recent destinations</string>
+  <string name="destination_clear_history">Clear history</string>
+  <string name="destination_pick_on_map">Pick on map</string>
+  <string name="destination_searching">Searching…</string>
+  <string name="destination_no_results">No places found. Try adding a city or street.</string>
+  <string name="destination_search_unavailable">Place search is unavailable on this device. You can pick a point on the map.</string>
+  <string name="destination_pin">Destination</string>
+  <string name="traffic_waiting_gps">Waiting for a current GPS fix</string>
+  <string name="traffic_loading">Finding a traffic-aware route…</string>
+  <string name="traffic_limit">Local free-tier request limit reached</string>
+  <string name="traffic_no_route">No driving route found</string>
+  <string name="traffic_arrived">Arrived</string>
+  <string name="traffic_end">End route</string>
+  <string name="maps_app_missing">Install or enable Google Maps to open Navigation.</string>
+  <string name="open_waze">Open Waze</string>
+  <string name="navigation_app_missing">Install or enable Google Maps or Waze to navigate.</string>
   <string name="app_name" translatable="false">Kesh Car</string>
   <string name="osm_attribution">© OpenStreetMap contributors</string>
 
@@ -28,20 +63,21 @@
   <string name="wifi_no_network">No network</string>
   <string name="bt_none_connected">None connected</string>
   <string name="bt_device">device</string>
-  <string name="weather_searching">searching…</string>
 
   <!-- weather (Open-Meteo WMO codes) -->
-  <string name="weather_clear">Clear</string>
-  <string name="weather_partly_cloudy">Partly cloudy</string>
-  <string name="weather_overcast">Overcast</string>
-  <string name="weather_fog">Fog</string>
-  <string name="weather_thunderstorm">Thunderstorm</string>
-  <string name="weather_showers">Showers</string>
-  <string name="weather_rain">Rain</string>
-  <string name="weather_drizzle">Drizzle</string>
 
   <!-- media card -->
   <string name="media_music">MUSIC</string>
+  <string name="media_previous">Previous track</string>
+  <string name="media_next">Next track</string>
+  <string name="media_play">Play</string>
+  <string name="media_pause">Pause</string>
+  <string name="media_show_lyrics">Show lyrics</string>
+  <string name="media_show_art">Show artwork</string>
+  <string name="media_lyrics_no_song">Play a song to see its lyrics.</string>
+  <string name="media_lyrics_loading">Finding lyrics…</string>
+  <string name="media_lyrics_unavailable">Lyrics unavailable for this track.</string>
+  <string name="media_lyrics_instrumental">Instrumental track</string>
   <string name="media_nothing_playing">Nothing playing</string>
   <string name="media_tap_to_open">Tap to open the player</string>
   <string name="media_bluetooth">Bluetooth audio</string>
@@ -75,7 +111,8 @@
   <string name="trip">TRIP</string>
   <string name="driving">DRIVING</string>
   <string name="top_speed">TOP SPEED</string>
-  <string name="total">TOTAL</string>
+  <string name="fuel_economy_unit" translatable="false">km/L</string>
+  <string name="fuel_economy_unavailable" translatable="false">—</string>
   <string name="trip_none">No trip right now · measured by Kesh Car\'s GPS</string>
   <string name="trip_since">Trip since %s · measured by GPS</string>
   <string name="vehicle_data">Vehicle data  ›</string>
@@ -136,4 +173,55 @@
   <string name="server_title">Map server</string>
   <string name="server_help">Raster tile URL with {z}, {x} and {y}. Make sure its terms allow the use you make of it.</string>
   <string name="server_invalid">Invalid URL: it must start with http(s):// and contain {z}, {x} and {y}</string>
+  <string name="spotify">SPOTIFY</string>
+  <string name="spotify_not_installed">Spotify is not installed</string>
+  <string name="spotify_tap_to_install">Tap to install Spotify</string>
+  <string name="spotify_tap_to_open">Tap to open Spotify</string>
+  <string name="location_tile">Location</string>
+  <string name="location_on">On</string>
+  <string name="quick_pages_description">Quick shortcuts, page %1$d of 2. Tap to switch.</string>
+  <string name="obd" translatable="false">OBD</string>
+  <string name="obd_connect">Connect adapter</string>
+  <string name="obd_disconnect">Disconnect adapter</string>
+  <string name="obd_disconnected">Adapter disconnected</string>
+  <string name="obd_connecting">Connecting…</string>
+  <string name="obd_connected">Adapter connected</string>
+  <string name="obd_failed">Adapter connection failed or timed out</string>
+  <string name="obd_wifi">Wi-Fi ELM327</string>
+  <string name="obd_bluetooth">Bluetooth Classic ELM327</string>
+  <string name="obd_host">Adapter host or IP address</string>
+  <string name="obd_port">Adapter port</string>
+  <string name="obd_invalid_host">Enter a host or IP address</string>
+  <string name="obd_invalid_port">Enter a port from 1 to 65535</string>
+  <string name="obd_pair_first">Turn on Bluetooth and pair the ELM327 adapter in Android settings first.</string>
+  <string name="obd_cvt_unverified">TCM decoder required</string>
+  <string name="obd_fuel_unavailable">Fuel rate unavailable</string>
+  <string name="obd_fuel_rate">Fuel rate · %1$.2f L/h</string>
+  <string name="obd_estimated_fuel_rate">Estimated fuel rate · %1$.2f L/h</string>
+  <string name="obd_economy" translatable="false">%1$.1f</string>
+  <string name="obd_celsius" translatable="false">%1$d °C</string>
+  <string name="cvt_temperature">CVT Temp.</string>
+  <string name="coolant_temperature">Engine Coolant Temp.</string>
+  <string name="center_navigation">Navigation</string>
+  <string name="center_dashboard">Dashboard</string>
+  <string-array name="temperature_level_names">
+    <item>Cold</item>
+    <item>Warm</item>
+    <item>Normal</item>
+    <item>Hot</item>
+    <item>Danger</item>
+  </string-array>
+  <string name="battery_alternator_voltage">Battery V.</string>
+  <string name="oxygen_sensor_voltage">O₂ Sensor Voltage</string>
+  <string name="obd_voltage" translatable="false">%1$.2f V</string>
+  <string name="trip_chart">Trip fuel consumption</string>
+  <string name="trip_no_log">No recorded trip yet</string>
+  <string name="trip_fuel_unavailable">No fuel data recorded. Live fuel telemetry is unavailable.</string>
+  <string name="trip_fuel_chart_axis">Fuel used (L) over elapsed time</string>
+  <string name="trip_history">Trip history</string>
+  <string name="trip_latest">Latest trip</string>
+  <string name="trip_export_csv">Export CSV</string>
+  <string name="trip_log_error">Could not read trip log</string>
+  <string name="trip_export_saved">Trip CSV saved</string>
+  <string name="trip_export_failed">Could not save trip CSV</string>
 </resources>

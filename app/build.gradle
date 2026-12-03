@@ -4,18 +4,51 @@ plugins { id 'com.android.application' }
 //   KESHCAR_KEYSTORE=/path/to/release.jks KESHCAR_KEYSTORE_PASSWORD=... KESHCAR_KEY_ALIAS=... [KESHCAR_KEY_PASSWORD=...]
 // Without them, `assembleRelease` produces an unsigned APK (sign it yourself with apksigner).
 def ks = System.getenv('KESHCAR_KEYSTORE')
+def navigationSdk = 'com.google.android.libraries.navigation:navigation:7.9.0'
+def googleMapsKey = providers.environmentVariable('XTRAIL_GOOGLE_MAPS_KEY').orElse('').get().trim()
+if (googleMapsKey && !(googleMapsKey ==~ /AIza[A-Za-z0-9_-]{35}/)) {
+  throw new GradleException('XTRAIL_GOOGLE_MAPS_KEY must be a Google Maps API key.')
+}
+if (!googleMapsKey) {
+  def localKeys = providers.fileContents(rootProject.layout.projectDirectory.file('../.apikey')).asText.orElse('').get()
+  def googleKeys = localKeys.findAll(/(?<![A-Za-z0-9_-])AIza[A-Za-z0-9_-]{35}(?![A-Za-z0-9_-])/).unique()
+  if (googleKeys.size() > 1) {
+    throw new GradleException('Multiple Google API keys found in .apikey. Select one with XTRAIL_GOOGLE_MAPS_KEY.')
+  }
+  googleMapsKey = googleKeys ? googleKeys.first() : ''
+}
+
+def navigationNotices = configurations.create('navigationNotices') {
+  canBeConsumed = false
+  transitive = false
+}
+def navigationAssets = layout.buildDirectory.dir('generated/navigation-assets')
+def copyNavigationNotices = tasks.register('copyNavigationNotices', Sync) {
+  from({ zipTree(navigationNotices.singleFile) }) {
+    include 'LICENSE'
+  }
+  into(navigationAssets.map { it.dir('google-navigation') })
+}
 
 android {
   namespace 'io.github.kesh2k.keshcar'
-  compileSdk 34
+  compileSdk 36
   defaultConfig {
     applicationId 'io.github.kesh2k.keshcar'
     minSdk 24
-    targetSdk 30
+    targetSdk 36
     versionCode 5
     versionName '1.2.0'
+    manifestPlaceholders = [googleMapsKey: googleMapsKey]
+    buildConfigField 'boolean', 'GOOGLE_MAPS_CONFIGURED', Boolean.toString(!googleMapsKey.isEmpty())
   }
-  compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+  buildFeatures { buildConfig true }
+  sourceSets.main.assets.srcDir(navigationAssets)
+  compileOptions {
+    coreLibraryDesugaringEnabled true
+    sourceCompatibility JavaVersion.VERSION_17
+    targetCompatibility JavaVersion.VERSION_17
+  }
   if (ks) {
     signingConfigs {
       release {
@@ -37,4 +70,12 @@ android {
   }
 }
 
-dependencies { implementation 'org.osmdroid:osmdroid-android:6.1.20' }
+tasks.named('preBuild').configure { dependsOn(copyNavigationNotices) }
+
+dependencies {
+  coreLibraryDesugaring 'com.android.tools:desugar_jdk_libs_nio:2.1.5'
+  implementation 'org.osmdroid:osmdroid-android:6.1.20'
+  implementation navigationSdk
+  implementation 'com.google.android.gms:play-services-cronet:18.0.1'
+  add('navigationNotices', navigationSdk + '@aar')
+}

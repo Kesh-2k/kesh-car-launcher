@@ -25,17 +25,8 @@
   <string name="wifi_no_network">Sem rede</string>
   <string name="bt_none_connected">Nenhum conectado</string>
   <string name="bt_device">aparelho</string>
-  <string name="weather_searching">procurando…</string>
 
   <!-- tempo -->
-  <string name="weather_clear">Limpo</string>
-  <string name="weather_partly_cloudy">Poucas nuvens</string>
-  <string name="weather_overcast">Nublado</string>
-  <string name="weather_fog">Neblina</string>
-  <string name="weather_thunderstorm">Tempestade</string>
-  <string name="weather_showers">Pancadas</string>
-  <string name="weather_rain">Chuva</string>
-  <string name="weather_drizzle">Garoa</string>
 
   <!-- música -->
   <string name="media_music">MÚSICA</string>
@@ -72,7 +63,6 @@
   <string name="trip">VIAGEM</string>
   <string name="driving">DIRIGINDO</string>
   <string name="top_speed">MÁXIMA</string>
-  <string name="total">TOTAL</string>
   <string name="trip_none">Nenhuma viagem agora · conta pelo GPS do Kesh Car</string>
   <string name="trip_since">Viagem desde %s · conta pelo GPS</string>
   <string name="vehicle_data">Dados do veículo  ›</string>
@@ -133,4 +123,15 @@
   <string name="server_title">Servidor do mapa</string>
   <string name="server_help">Endereço de tiles raster com {z}, {x} e {y}. Confira se os termos do serviço permitem o uso que você faz.</string>
   <string name="server_invalid">Endereço inválido: precisa começar com http(s):// e ter {z}, {x} e {y}</string>
+  <string name="spotify">SPOTIFY</string>
+  <string name="spotify_not_installed">Spotify n&#227;o instalado</string>
+  <string name="spotify_tap_to_install">Toque para instalar o Spotify</string>
+  <string name="spotify_tap_to_open">Toque para abrir o Spotify</string>
+  <string name="location_tile">Localiza&#231;&#227;o</string>
+  <string name="location_on">Ativada</string>
+  <string name="quick_pages_description">Atalhos rápidos, página %1$d de 2. Toque para alternar.</string>
+  <string name="cvt_temperature">Temp. CVT</string>
+  <string name="coolant_temperature">Temp. do Motor</string>
+  <string name="center_navigation">Navega&#231;&#227;o</string>
+  <string name="center_dashboard">Painel</string>
 </resources>
