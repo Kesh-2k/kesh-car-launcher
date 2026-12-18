@@ -33,7 +33,8 @@ public class MediaListener extends NotificationListenerService {
 
   @Override public void onCreate() {
     super.onCreate();
-    registerReceiver(powerOn, new IntentFilter("autochips.intent.action.QB_POWERON"));
+    IntentFilter f = new IntentFilter("autochips.intent.action.QB_POWERON");
+    if (android.os.Build.VERSION.SDK_INT >= 33) registerReceiver(powerOn, f, RECEIVER_EXPORTED); else registerReceiver(powerOn, f);
     // re-bound right after the stock force-stop on power-off: come back to the front right away
     home(500);
   }

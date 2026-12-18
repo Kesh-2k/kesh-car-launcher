@@ -189,13 +189,26 @@ public class Home extends Activity {
 
   /** Runtime location permission, asked once per launch (ADB-provisioned units already have it). */
   void askLocation() {
-    if (askedLocation || checkSelfPermission(android.Manifest.permission.ACCESS_FINE_LOCATION) == PackageManager.PERMISSION_GRANTED) return;
+    if (askedLocation) return;
+    List<String> want = new ArrayList<>();
+    if (checkSelfPermission(android.Manifest.permission.ACCESS_FINE_LOCATION) != PackageManager.PERMISSION_GRANTED) {
+      want.add(android.Manifest.permission.ACCESS_FINE_LOCATION);
+      want.add(android.Manifest.permission.ACCESS_COARSE_LOCATION);
+    }
+    if (android.os.Build.VERSION.SDK_INT >= 31 && checkSelfPermission(android.Manifest.permission.BLUETOOTH_CONNECT) != PackageManager.PERMISSION_GRANTED)
+      want.add(android.Manifest.permission.BLUETOOTH_CONNECT);
+    if (want.isEmpty()) return;
     askedLocation = true;
-    requestPermissions(new String[]{android.Manifest.permission.ACCESS_FINE_LOCATION, android.Manifest.permission.ACCESS_COARSE_LOCATION}, 1);
+    requestPermissions(want.toArray(new String[0]), 1);
   }
 
   @Override public void onRequestPermissionsResult(int req, String[] perms, int[] res) {
     super.onRequestPermissionsResult(req, perms, res);
+    if (android.os.Build.VERSION.SDK_INT >= 31 && checkSelfPermission(android.Manifest.permission.BLUETOOTH_CONNECT) == PackageManager.PERMISSION_GRANTED) {
+      try { unregisterReceiver(netBt); } catch (Exception ignored) {}
+      startStatus();
+    }
+    if (perms.length > 0 && !android.Manifest.permission.ACCESS_FINE_LOCATION.equals(perms[0])) return;
     if (res.length > 0 && res[0] == PackageManager.PERMISSION_GRANTED) {
       street.setText(R.string.searching_gps);
       streetLabel.setText(gpsLabel());
@@ -2242,7 +2255,8 @@ public class Home extends Activity {
         try {
           ad.getProfileProxy(this, new android.bluetooth.BluetoothProfile.ServiceListener() {
             @Override public void onServiceConnected(int p, android.bluetooth.BluetoothProfile proxy) {
-              for (android.bluetooth.BluetoothDevice d : proxy.getConnectedDevices()) btNames.add(btName(d));
+              try { for (android.bluetooth.BluetoothDevice d : proxy.getConnectedDevices()) btNames.add(btName(d)); }
+              catch (SecurityException ignored) {} // Android 12+ without BLUETOOTH_CONNECT
               ad.closeProfileProxy(p, proxy);
               ui.post(Home.this::updateStatus);
             }
