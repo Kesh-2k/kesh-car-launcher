@@ -7,11 +7,11 @@ def ks = System.getenv('KESHCAR_KEYSTORE')
 
 android {
   namespace 'io.github.kesh2k.keshcar'
-  compileSdk 34
+  compileSdk 36
   defaultConfig {
     applicationId 'io.github.kesh2k.keshcar'
     minSdk 24
-    targetSdk 30
+    targetSdk 36
     versionCode 5
     versionName '1.2.0'
   }

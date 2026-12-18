@@ -3,6 +3,24 @@
 All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Changed
+- **Targets Android 16 (API 36)** (was API 30), built with AGP 8.13 / Gradle 8.14.3. Google Play Protect blocks
+  installing apps that target old Android versions on recent devices ("App de risco bloqueado"); this build installs
+  normally. Tested on a Galaxy Tab A9 (SM-X115) running Android 16.
+
+### Fixed
+- **Bluetooth tile on Android 12+**: reading connected device names needs `BLUETOOTH_CONNECT`, without it the
+  profile callback threw a `SecurityException` on the main thread. The permission is now declared and asked together
+  with location, and the lookup no longer crashes if it is denied.
+- **Back button on Android 16**: predictive back stops calling `onBackPressed()` for apps targeting API 36; opted out
+  so Back still closes the app drawer and the area picker.
+- **Landscape on large screens**: Android 16 ignores the orientation lock on tablets (sw ≥ 600 dp) unless the app
+  opts out; it now does.
+- **Autochips power-on receiver**: Android 14+ requires context-registered receivers for non-system broadcasts to be
+  marked exported, otherwise `registerReceiver` throws.
+
 ## [1.2.0] - 2026-11-28
 
 ### Changed
