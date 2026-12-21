@@ -1,139 +1,138 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-  <string name="app_name" translatable="false">Kesh Car</string>
   <string name="osm_attribution">© OpenStreetMap contributors</string>
 
   <!-- map -->
-  <string name="you_are_on">YOU ARE ON</string>
-  <string name="searching_gps">Searching for GPS…</string>
-  <string name="gps_off">GPS is off</string>
-  <string name="gps_off_label">GPS OFF</string>
-  <string name="gps_searching_label">SEARCHING FOR GPS</string>
-  <string name="gps_last_position_label">LAST KNOWN POSITION · SEARCHING FOR GPS</string>
+  <string name="you_are_on">شما اینجا هستید</string>
+  <string name="searching_gps">در جست‌وجوی GPS…</string>
+  <string name="gps_off">GPS خاموش است</string>
+  <string name="gps_off_label">GPS خاموش</string>
+  <string name="gps_searching_label">در جست‌وجوی GPS</string>
+  <string name="gps_last_position_label">آخرین موقعیت · در جست‌وجوی GPS</string>
   <plurals name="satellites">
-    <item quantity="one">%d SATELLITE</item>
-    <item quantity="other">%d SATELLITES</item>
+    <item quantity="one">%d ماهواره</item>
+    <item quantity="other">%d ماهواره</item>
   </plurals>
-  <string name="no_location_permission">No location permission</string>
-  <string name="offline_last_street">OFFLINE · LAST KNOWN STREET</string>
-  <string name="streets_imported">Offline street names loaded</string>
-  <string name="streets_invalid">That is not a Kesh Car streets.bin file</string>
-  <string name="where_to">Where to?</string>
+  <string name="no_location_permission">دسترسی موقعیت مکانی داده نشده</string>
+  <string name="offline_last_street">آفلاین · آخرین خیابان</string>
+  <string name="streets_imported">نام خیابان‌های آفلاین بارگذاری شد</string>
+  <string name="streets_invalid">این فایل streets.bin مخصوص Kesh Car نیست</string>
+  <string name="where_to">کجا برویم؟</string>
 
   <!-- quick tiles -->
-  <string name="wifi">Wi-Fi</string>
-  <string name="bluetooth">Bluetooth</string>
-  <string name="state_off">Off</string>
-  <string name="wifi_connected">Connected</string>
-  <string name="wifi_no_network">No network</string>
-  <string name="bt_none_connected">None connected</string>
-  <string name="bt_device">device</string>
-  <string name="weather_searching">searching…</string>
+  <string name="wifi">وای‌فای</string>
+  <string name="bluetooth">بلوتوث</string>
+  <string name="state_off">خاموش</string>
+  <string name="wifi_connected">متصل</string>
+  <string name="wifi_no_network">بدون شبکه</string>
+  <string name="bt_none_connected">دستگاهی متصل نیست</string>
+  <string name="bt_device">دستگاه</string>
+  <string name="weather_searching">در حال دریافت…</string>
 
-  <!-- weather (Open-Meteo WMO codes) -->
-  <string name="weather_clear">Clear</string>
-  <string name="weather_partly_cloudy">Partly cloudy</string>
-  <string name="weather_overcast">Overcast</string>
-  <string name="weather_fog">Fog</string>
-  <string name="weather_thunderstorm">Thunderstorm</string>
-  <string name="weather_showers">Showers</string>
-  <string name="weather_rain">Rain</string>
-  <string name="weather_drizzle">Drizzle</string>
+  <!-- weather -->
+  <string name="weather_clear">صاف</string>
+  <string name="weather_partly_cloudy">نیمه‌ابری</string>
+  <string name="weather_overcast">ابری</string>
+  <string name="weather_fog">مه</string>
+  <string name="weather_thunderstorm">رعدوبرق</string>
+  <string name="weather_showers">رگبار</string>
+  <string name="weather_rain">باران</string>
+  <string name="weather_drizzle">نم‌نم باران</string>
 
   <!-- media card -->
-  <string name="media_music">MUSIC</string>
-  <string name="media_nothing_playing">Nothing playing</string>
-  <string name="media_tap_to_open">Tap to open the player</string>
-  <string name="media_bluetooth">Bluetooth audio</string>
-  <string name="media_bluetooth_hint">Use the buttons to control the phone</string>
-  <string name="media_need_access">See what\'s playing</string>
-  <string name="media_tap_to_allow">Tap to allow notification access</string>
-  <string name="media_playing">PLAYING · %s</string>
-  <string name="media_paused">PAUSED · %s</string>
-  <string name="media_last_played">LAST PLAYED · %s</string>
+  <string name="media_music">موسیقی</string>
+  <string name="media_nothing_playing">چیزی پخش نمی‌شود</string>
+  <string name="media_tap_to_open">برای باز کردن پخش‌کننده لمس کنید</string>
+  <string name="media_bluetooth">صدای بلوتوث</string>
+  <string name="media_bluetooth_hint">با دکمه‌ها گوشی را کنترل کنید</string>
+  <string name="media_need_access">نمایش آهنگ در حال پخش</string>
+  <string name="media_tap_to_allow">برای دسترسی به اعلان‌ها لمس کنید</string>
+  <string name="media_playing">در حال پخش · %s</string>
+  <string name="media_paused">متوقف · %s</string>
+  <string name="media_last_played">آخرین پخش · %s</string>
 
   <!-- app drawer -->
-  <string name="all_apps">All apps</string>
-  <string name="choose_shortcut_app">Choose an app for this shortcut</string>
-  <string name="remove_shortcut">Remove shortcut</string>
-  <string name="close">Close</string>
+  <string name="all_apps">همهٔ برنامه‌ها</string>
+  <string name="choose_shortcut_app">برنامهٔ این میان‌بر را انتخاب کنید</string>
+  <string name="remove_shortcut">حذف میان‌بر</string>
+  <string name="close">بستن</string>
 
-  <!-- "My car" page -->
-  <string name="car_label">MY CAR</string>
-  <string name="car_default_name">Your car</string>
-  <string name="car_default_details">Tap Edit to add its name and a photo</string>
-  <string name="car_edit">✎  Edit</string>
-  <string name="car_edit_title">My car</string>
-  <string name="car_name_hint">Name (e.g. Corolla)</string>
-  <string name="car_details_hint">Details (e.g. Toyota · 2019 · Silver)</string>
-  <string name="car_choose_photo">Choose photo</string>
-  <string name="car_remove_photo">Remove photo</string>
-  <string name="car_no_gallery">No gallery or file manager app found</string>
-  <string name="car_photo_error">Could not load that image</string>
-  <string name="save">Save</string>
-  <string name="cancel">Cancel</string>
-  <string name="trip">TRIP</string>
-  <string name="driving">DRIVING</string>
-  <string name="top_speed">TOP SPEED</string>
-  <string name="total">TOTAL</string>
-  <string name="trip_none">No trip right now · measured by Kesh Car\'s GPS</string>
-  <string name="trip_since">Trip since %s · measured by GPS</string>
-  <string name="vehicle_data">Vehicle data  ›</string>
+  <!-- My car -->
+  <string name="car_label">ماشین من</string>
+  <string name="car_default_name">ماشین شما</string>
+  <string name="car_default_details">برای افزودن نام و عکس، ویرایش را بزنید</string>
+  <string name="car_edit">✎  ویرایش</string>
+  <string name="car_edit_title">ماشین من</string>
+  <string name="car_name_hint">نام (مثلاً پژو ۲۰۶)</string>
+  <string name="car_details_hint">مشخصات (مثلاً پژو · ۱۴۰۰ · سفید)</string>
+  <string name="car_choose_photo">انتخاب عکس</string>
+  <string name="car_remove_photo">حذف عکس</string>
+  <string name="car_no_gallery">گالری یا مدیر فایل پیدا نشد</string>
+  <string name="car_photo_error">عکس بارگذاری نشد</string>
+  <string name="save">ذخیره</string>
+  <string name="cancel">لغو</string>
+  <string name="trip">سفر</string>
+  <string name="driving">رانندگی</string>
+  <string name="top_speed">بیشترین سرعت</string>
+  <string name="total">مجموع</string>
+  <string name="trip_none">سفری در جریان نیست · محاسبه با GPS برنامه</string>
+  <string name="trip_since">شروع سفر %s · محاسبه با GPS</string>
+  <string name="vehicle_data">اطلاعات خودرو  ‹</string>
 
   <!-- settings -->
-  <string name="settings">Settings</string>
-  <string name="settings_panel">MUSIC PANEL (THE MAP GETS THE REST)</string>
-  <string name="panel_auto">Auto</string>
-  <string name="panel_medium">Medium</string>
-  <string name="panel_small">Small</string>
-  <string name="panel_hidden">Hidden</string>
-  <string name="settings_units">SPEED AND DISTANCE</string>
+  <string name="settings">تنظیمات</string>
+  <string name="settings_panel">پنل موسیقی (بقیهٔ صفحه برای نقشه)</string>
+  <string name="panel_auto">خودکار</string>
+  <string name="panel_medium">متوسط</string>
+  <string name="panel_small">کوچک</string>
+  <string name="panel_hidden">مخفی</string>
+  <string name="settings_units">سرعت و مسافت</string>
   <string name="units_metric">km/h · km</string>
-  <string name="units_imperial">mph · miles</string>
-  <string name="settings_streets">OFFLINE STREET NAMES</string>
-  <string name="settings_streets_hint">Load a streets.bin built for your region (see the README) to show street names without internet.</string>
-  <string name="settings_streets_import">Import streets.bin…</string>
+  <string name="units_imperial">mph · مایل</string>
+  <string name="settings_streets">نام خیابان‌ها (آفلاین)</string>
+  <string name="settings_streets_hint">برای نمایش نام خیابان بدون اینترنت، فایل streets.bin منطقهٔ خود را بارگذاری کنید (راهنما در README).</string>
+  <string name="settings_streets_import">بارگذاری streets.bin…</string>
 
   <!-- offline maps -->
-  <string name="settings_offline_maps">OFFLINE MAPS</string>
-  <string name="offline_none">No offline maps yet. Choose an area to keep its map on the unit and use it without internet.</string>
-  <string name="offline_area_info">%1$s · %2$s detail%3$s</string>
-  <string name="offline_other_server">other map server</string>
-  <string name="offline_show">Show</string>
-  <string name="offline_delete">Delete</string>
-  <string name="offline_delete_confirm">Delete the offline map \"%s\"?</string>
-  <string name="offline_choose_area">+ Choose an area to download</string>
+  <string name="settings_offline_maps">نقشه‌های آفلاین</string>
+  <string name="offline_none">هنوز نقشهٔ آفلاین ندارید. یک منطقه را انتخاب کنید تا بدون اینترنت استفاده شود.</string>
+  <string name="offline_area_info">%1$s · جزئیات %2$s%3$s</string>
+  <string name="offline_other_server">سرور نقشهٔ دیگر</string>
+  <string name="offline_show">نمایش</string>
+  <string name="offline_delete">حذف</string>
+  <string name="offline_delete_confirm">نقشهٔ آفلاین \"%s\" حذف شود؟</string>
+  <string name="offline_choose_area">+ انتخاب منطقه برای دانلود</string>
   <string name="offline_downloading">⬇ %1$s · %2$d%%</string>
-  <string name="offline_done">Offline map \"%s\" ready</string>
-  <string name="offline_partial">Offline map \"%1$s\" saved, but %2$d tiles failed (internet dropped?). Download it again to complete it.</string>
-  <string name="offline_failed">Could not download the map. Check the internet connection.</string>
-  <string name="offline_cancel_confirm">Stop downloading \"%s\"? What was downloaded is discarded.</string>
-  <string name="offline_stop">Stop</string>
-  <string name="offline_keep">Keep downloading</string>
-  <string name="detail_low">low</string>
-  <string name="detail_medium">medium</string>
-  <string name="detail_high">high</string>
-  <string name="detail_max">maximum</string>
-  <string name="area_title">OFFLINE MAP · MOVE AND ZOOM THE MAP TO FIT THE AREA IN THE FRAME</string>
-  <string name="area_search_hint">Search a city or place</string>
-  <string name="area_search">Search</string>
-  <string name="area_not_found">Place not found (or no internet)</string>
-  <string name="area_detail">Detail: %s</string>
-  <string name="area_download">Download</string>
-  <string name="area_size">%1$s tiles · about %2$s</string>
-  <string name="area_osm_limit">Too big for the OpenStreetMap servers (they allow 250 detailed tiles per download). Zoom in, lower the detail or set your own map server in Settings.</string>
-  <string name="area_too_big">Area too big. Zoom in or lower the detail.</string>
-  <string name="area_name_title">Name this map</string>
-  <string name="area_name_hint">e.g. Home town</string>
-  <string name="area_default_name">Map %d</string>
+  <string name="offline_done">نقشهٔ آفلاین \"%s\" آماده شد</string>
+  <string name="offline_partial">نقشهٔ \"%1$s\" ذخیره شد، اما %2$d کاشی دانلود نشد (قطع اینترنت؟). برای تکمیل، دوباره دانلود کنید.</string>
+  <string name="offline_failed">دانلود نقشه ناموفق بود. اینترنت را بررسی کنید.</string>
+  <string name="offline_cancel_confirm">دانلود \"%s\" متوقف شود؟ بخش دانلودشده حذف می‌شود.</string>
+  <string name="offline_stop">توقف</string>
+  <string name="offline_keep">ادامهٔ دانلود</string>
+  <string name="detail_low">کم</string>
+  <string name="detail_medium">متوسط</string>
+  <string name="detail_high">زیاد</string>
+  <string name="detail_max">حداکثر</string>
+  <string name="area_title">نقشهٔ آفلاین · منطقه را با جابه‌جایی و زوم داخل کادر قرار دهید</string>
+  <string name="area_search_hint">جست‌وجوی شهر یا مکان</string>
+  <string name="area_search">جست‌وجو</string>
+  <string name="area_not_found">مکان پیدا نشد (یا اینترنت قطع است)</string>
+  <string name="area_detail">جزئیات: %s</string>
+  <string name="area_download">دانلود</string>
+  <string name="area_size">%1$s کاشی · حدود %2$s</string>
+  <string name="area_osm_limit">منطقه برای سرور OpenStreetMap بزرگ است (حداکثر ۲۵۰ کاشی پرجزئیات در هر دانلود). زوم کنید، جزئیات را کم کنید یا در تنظیمات سرور خودتان را وارد کنید.</string>
+  <string name="area_too_big">منطقه خیلی بزرگ است. زوم کنید یا جزئیات را کم کنید.</string>
+  <string name="area_name_title">نام این نقشه</string>
+  <string name="area_name_hint">مثلاً شهر من</string>
+  <string name="area_default_name">نقشهٔ %d</string>
 
   <!-- map server -->
-  <string name="settings_server">MAP SERVER</string>
-  <string name="server_osm">OpenStreetMap (default)</string>
+  <string name="settings_server">سرور نقشه</string>
+  <string name="server_osm">OpenStreetMap (پیش‌فرض)</string>
   <string name="server_osm_short">OpenStreetMap</string>
-  <string name="server_hint">Your own server or a provider that allows offline use lets you download bigger areas.</string>
-  <string name="server_change">Change server…</string>
-  <string name="server_title">Map server</string>
-  <string name="server_help">Raster tile URL with {z}, {x} and {y}. Make sure its terms allow the use you make of it.</string>
-  <string name="server_invalid">Invalid URL: it must start with http(s):// and contain {z}, {x} and {y}</string>
+  <string name="server_hint">با سرور خودتان یا سرویسی که استفادهٔ آفلاین را مجاز می‌داند، می‌توانید مناطق بزرگ‌تری دانلود کنید.</string>
+  <string name="server_change">تغییر سرور…</string>
+  <string name="server_title">سرور نقشه</string>
+  <string name="server_help">نشانی کاشی‌های رستری شامل {z} و {x} و {y}. مطمئن شوید شرایط سرویس، استفادهٔ شما را مجاز می‌داند.</string>
+  <string name="server_invalid">نشانی نامعتبر است: باید با http(s):// شروع شود و {z} و {x} و {y} داشته باشد</string>
 </resources>
